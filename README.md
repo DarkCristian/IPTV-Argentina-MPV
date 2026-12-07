@@ -1,2 +1,11 @@
-# IPTV-Argentina-MPV
-Lista M3U argentina para abrir directamente en MPV
+# IPTV Argentina MPV
+
+Copia de las 226 entradas de [IPTV-Argentina-EPG](https://github.com/DarkCristian/IPTV-Argentina-EPG).
+
+[Lista M3U directa](https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/main/argentina.m3u)
+
+```sh
+mpv --playlist="https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/main/argentina.m3u"
+```
+
+Los enlaces apuntan a señales de terceros. La disponibilidad depende de cada proveedor.
