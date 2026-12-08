@@ -261,7 +261,7 @@ https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaAccion.ar@SD" tvg-logo="https://i.imgur.com/z5NwizH.png" http-referrer="https://xtrematv.com/?p=1434" group-title="10 - Canales adicionales",Xtrema Accion
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1434
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
-#EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" tvg-logo="https://i.imgur.com/X2d8y4e.png" http-referrer="https://xtrematv.com/?p=1390" group-title="10 - Canales adicionales",Xtrema Cartoons
+#EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" tvg-logo="https://i.imgur.com/X2d8y4e.png" http-referrer="https://xtrematv.com/?p=1390" group-title="04 - Animación",Xtrema Cartoons
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1390
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaCineClasico.ar@SD" tvg-logo="https://i.imgur.com/j91M4Yf.png" http-referrer="https://xtrematv.com/?p=1460" group-title="10 - Canales adicionales",Xtrema Cine Clasico
@@ -285,7 +285,7 @@ https://panel.host-live.com:19360/8012/8012.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/282_Garage_TV.png" group-title="10 - Canales adicionales",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Retroclub.ar@SD" tvg-logo="https://cdn.https://m3u.cl/logo/1719_Retroclub.png" group-title="08 - Música",Retroclub
-https://video08.logicahost.com.br/retroclub/retroclub/playlist.m3u8
+https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="ZNNoticias.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/775_ZN_Noticias.png" group-title="02 - Noticias nacionales",ZN Noticias
 https://stmv3.voxtvhd.com.br/znnoticias/znnoticias/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1078" tvg-logo="https://cdn.m3u.cl/logo/1078_Canal_6___Viento_Recio_Internacional.png" group-title="09 - Religiosos",Canal 6 - Viento Recio Internacional
@@ -294,6 +294,14 @@ https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
 https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="IngenioFM.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="08 - Música",Ingenio FM
 https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
+#EXTINF:-1 tvg-id="MagicKids.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1304_Magic_Kids.png" group-title="04 - Animación",Magic Kids
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1 tvg-id="AnimeZoneTV.do@SD" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="04 - Animación",Anime Zone TV
+http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="kaaps.1458" tvg-logo="https://cdn.m3u.cl/logo/1458_OKfm_105_7.png" group-title="10 - Canales adicionales",OKfm 105.7
+https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="kaaps.movieflix" tvg-logo="https://cdn.m3u.cl/logo/1620_MovieFlix.png" group-title="06 - Cine y series",MovieFlix
+https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal2deUshuaia.ar@SD" tvg-logo="https://i.ibb.co/q5NPdK2/canal2-logo.png" group-title="11 - Canales provinciales y regionales",Canal 2 de Ushuaia (1080p)
 https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8
 #EXTINF:-1 tvg-id="Canal2Gualeguay.ar@SD" tvg-logo="https://i.imgur.com/TOlncyp.png" group-title="11 - Canales provinciales y regionales",Canal 2 Gualeguay (1080p)
@@ -326,7 +334,7 @@ https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Jujuy.ar@SD" tvg-logo="https://i.imgur.com/qB6I274.png" group-title="11 - Canales provinciales y regionales",Canal 4 Jujuy (1080p)
 https://5cd577a3dd8ec.streamlock.net/CAMARAS/live4/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal4Posadas.ar@SD" tvg-logo="https://i.imgur.com/tElJr3e.png" group-title="11 - Canales provinciales y regionales",Canal 4 Posadas (1080p)
-http://190.128.214.97:64333/play/a06l/index.m3u8
+https://iptv.ixfo.com.ar:30443/live-HD/C4POS/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal4SanJuan.ar@SD" tvg-logo="https://i.imgur.com/MsCnwRA.png" group-title="11 - Canales provinciales y regionales",Canal 4 San Juan (576p)
 https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Teleaire.ar@SD" tvg-logo="https://i.imgur.com/XyiNvbY.png" group-title="11 - Canales provinciales y regionales",Canal 4 Teleaire
@@ -436,7 +444,7 @@ https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
 #EXTINF:-1 tvg-id="CorreaRadiovision.ar@SD" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" group-title="11 - Canales provinciales y regionales",Correa Radiovision (720p)
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
 #EXTINF:-1 tvg-id="CorrientesTV.ar@SD" tvg-logo="https://i.imgur.com/7PBkvRp.png" group-title="11 - Canales provinciales y regionales",Corrientes TV (352p)
-https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
+https://vivo.solumedia.com:19360/telemedia/telemedia.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="CosmosTv.ar@HD" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="11 - Canales provinciales y regionales",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar@SD" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="11 - Canales provinciales y regionales",Cosmos Tv SD
@@ -521,3 +529,9 @@ https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8?PlaylistM3U
 https://audiov-srv2.rec.unrc.edu.ar/hls/stream.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="UrbanaTeVe.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1372_Urbana_TeVe.png" group-title="11 - Canales provinciales y regionales",Urbana TeVe
 https://nd106.republicaservers.com:4433/c7812.mp4?PlaylistM3UCL
+#EXTINF:-1 tvg-id="kaaps.279" tvg-logo="https://cdn.m3u.cl/logo/279_Chaco_TV.png" group-title="11 - Canales provinciales y regionales",Chaco TV
+https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Canal10Salta.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/281_El_10_TV_Salta.png" group-title="11 - Canales provinciales y regionales",El 10 TV Salta
+https://el10tvstream.digitalnoa.com.ar/memfs/accd8bcb-61b0-416b-bf02-0245cb8267f6_output_0.m3u8?session=HQnDkiiefYtyyMntKPEH8d&PlaylistM3UCL
+#EXTINF:-1 tvg-id="kaaps.1460" tvg-logo="https://cdn.m3u.cl/logo/1460_FM_Universo.png" group-title="11 - Canales provinciales y regionales",FM Universo
+https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8?PlaylistM3UCL
