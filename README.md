@@ -1,6 +1,6 @@
 # IPTV Argentina MPV
 
-Copia de las 250 entradas de [IPTV-Argentina-EPG](https://github.com/DarkCristian/IPTV-Argentina-EPG).
+Copia de las 251 entradas de [IPTV-Argentina-EPG](https://github.com/DarkCristian/IPTV-Argentina-EPG).
 
 [Lista M3U directa](https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/main/argentina.m3u)
 

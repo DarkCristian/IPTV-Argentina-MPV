@@ -24,7 +24,7 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="01 - Nacionales",NET TV (1080p)
-https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8?PlaylistM3UCL
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CarasTV.ar@SD" tvg-logo="https://i.imgur.com/7dl4yQY.jpeg" group-title="02 - Noticias nacionales",Caras TV (1080p)
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Encuentro.ar@SD" tvg-logo="https://i.imgur.com/uBBZR1X.png" group-title="01 - Nacionales",Encuentro (720p)
@@ -271,7 +271,7 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 #EXTINF:-1 tvg-id="SenalUrbana.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/218_Senal_Urbana.png" group-title="10 - Canales adicionales",Señal Urbana
-https://vtm2.msinteractiva.com/urbanamas/urbanamas/playlist.m3u8?PlaylistM3UCL
+https://stmv1.voxtvhd.com.br/urbanamas/urbanamas/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalE.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1417_Canal_E.png" group-title="02 - Noticias nacionales",Canal E
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1790" tvg-logo="https://cdn.m3u.cl/logo/1790_La_Vitrola_Tv_HD_TV5.png" group-title="10 - Canales adicionales",La Vitrola Tv HD TV5
@@ -285,13 +285,15 @@ https://panel.host-live.com:19360/8012/8012.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/282_Garage_TV.png" group-title="10 - Canales adicionales",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Retroclub.ar@SD" tvg-logo="https://cdn.https://m3u.cl/logo/1719_Retroclub.png" group-title="08 - Música",Retroclub
-https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8?PlaylistM3UCL
+https://video08.logicahost.com.br/retroclub/retroclub/playlist.m3u8
 #EXTINF:-1 tvg-id="ZNNoticias.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/775_ZN_Noticias.png" group-title="02 - Noticias nacionales",ZN Noticias
 https://stmv3.voxtvhd.com.br/znnoticias/znnoticias/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1078" tvg-logo="https://cdn.m3u.cl/logo/1078_Canal_6___Viento_Recio_Internacional.png" group-title="09 - Religiosos",Canal 6 - Viento Recio Internacional
 https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1462" tvg-logo="https://cdn.m3u.cl/logo/1462_Inminente_TV.png" group-title="10 - Canales adicionales",Inminente TV
 https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="IngenioFM.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="08 - Música",Ingenio FM
+https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
 #EXTINF:-1 tvg-id="Canal2deUshuaia.ar@SD" tvg-logo="https://i.ibb.co/q5NPdK2/canal2-logo.png" group-title="11 - Canales provinciales y regionales",Canal 2 de Ushuaia (1080p)
 https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8
 #EXTINF:-1 tvg-id="Canal2Gualeguay.ar@SD" tvg-logo="https://i.imgur.com/TOlncyp.png" group-title="11 - Canales provinciales y regionales",Canal 2 Gualeguay (1080p)
@@ -500,7 +502,7 @@ https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 tvg-id="XamaTV.ar@SD" tvg-logo="https://i.imgur.com/dcNzVNN.png" group-title="11 - Canales provinciales y regionales",Xama TV
 https://srs.unsj.edu.ar/live/xama/xama.flv
 #EXTINF:-1 tvg-id="m3ucl.219" tvg-logo="https://cdn.m3u.cl/logo/219_Crossing_TV.png" group-title="11 - Canales provinciales y regionales",Crossing TV
-https://vtm1.msinteractiva.com/crossingtv/crossingtv/playlist.m3u8?PlaylistM3UCL
+https://stmv6.voxtvhd.com.br/crossingtv/crossingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="m3ucl.820" tvg-logo="https://cdn.m3u.cl/logo/820_El_Palomar_TV_Tucuman.png" group-title="11 - Canales provinciales y regionales",El Palomar TV Tucuman
 https://stmv1.voxtvhd.com.br/palomartv/palomartv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="LinkTV.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/212_Link_TV.png" group-title="11 - Canales provinciales y regionales",Link TV
