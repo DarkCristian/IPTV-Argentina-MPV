@@ -44,8 +44,10 @@ https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="MagicKids.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1304_Magic_Kids.png" group-title="04 - Animación",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-EPG/main/epg.xml.gz,http://epg.locomotiontv.com/guia.xml"
-#EXTINF:-1 tvg-id="LocomotionTV" tvg-name="Locomotion TV" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/8/82/Locomotion.svg/revision/latest?cb=20220226180136" group-title="09 - Animación",Locomotion TV
-http://locomotiontv.com/envivo/xtv/m3u
+#EXTINF:-1 tvg-name="LOCOMOTION 24/7" tvg-id="LOCOMOTION24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="09 - Animación",Locomotion TV
+https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+#EXTINF:-1 tvg-name="AnimeStation" tvg-id="ANIMESTATION.ar" tvg-logo="https://i.imgur.com/z780GyN.png" group-title="09 - Animación",AnimeStation
+https://serenotv.com/canal-locomotion.m3u8
 #EXTINF:-1 tvg-id="AnimeZoneTV.do@SD" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="04 - Animación",Anime Zone TV
 http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Primired.ar@HD" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="10 - Canales adicionales",Primired (1080p) [Not 24/7]
