@@ -46,7 +46,7 @@ https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-EPG/main/epg.xml.gz,http://epg.locomotiontv.com/guia.xml"
 #EXTINF:-1 tvg-name="LOCOMOTION 24/7" tvg-id="LOCOMOTION24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="09 - Animación",Locomotion TV
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
-#EXTINF:-1 tvg-name="AnimeStation" tvg-id="ANIMAX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Animax_logo.svg" group-title="09 - Animación",ANIMAX
+#EXTINF:-1 tvg-name="ANIMAX" tvg-id="ANIMAX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Animax_logo.svg" group-title="09 - Animación",ANIMAX
 https://serenotv.com/canal-locomotion.m3u8
 #EXTINF:-1 tvg-id="AnimeZoneTV.do@SD" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="04 - Animación",Anime Zone TV
 http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
