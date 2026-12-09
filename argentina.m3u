@@ -33,6 +33,15 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/282_Garage_TV.png" group-title="10 - Canales adicionales",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="MagicKids.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1304_Magic_Kids.png" group-title="04 - Animación",Magic Kids
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-EPG/main/epg.xml.gz,http://epg.locomotiontv.com/guia.xml"
+#EXTINF:-1 tvg-id="LocomotionTV" tvg-name="Locomotion TV" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/8/82/Locomotion.svg/revision/latest?cb=20220226180136" group-title="09 - Animación",Locomotion TV
+http://locomotiontv.com/envivo/xtv/m3u
+#EXTINF:-1 tvg-id="AnimeZoneTV.do@SD" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="04 - Animación",Anime Zone TV
+http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Primired.ar@HD" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="10 - Canales adicionales",Primired (1080p) [Not 24/7]
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="04 - Infantiles",Cartoon Network Latin America South Atlantic (1080p)
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="04 - Infantiles",Nickelodeon
@@ -43,6 +52,8 @@ http://181.224.200.5:2277/play/a00o/index.m3u8
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="04 - Infantiles",Tooncast (1080p)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="10 - Canales adicionales",Plim Plim (1080p)
+http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@SD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="05 - Internacionales",Telesur
 http://181.78.211.244:8005/play/a0cc/index.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve@HD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="05 - Internacionales",Telesur HD
@@ -198,8 +209,6 @@ https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
 https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 #EXTINF:-1 tvg-id="PancTV.ar@SD" tvg-logo="https://i.imgur.com/u1dnEVv.png" group-title="10 - Canales adicionales",Panc TV (720p) [Not 24/7]
 https://panctv.ddns.net/hls/ar/live.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="10 - Canales adicionales",Plim Plim (1080p)
-http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="PowerMaxRadioTV.ar@SD" tvg-logo="https://i.ibb.co/qgZLYDj/channels4-profile-6.jpg" group-title="10 - Canales adicionales",Power Max Radio TV (720p)
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="10 - Canales adicionales",PowerHD (720p)
@@ -256,12 +265,6 @@ https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
 https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="IngenioFM.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="08 - Música",Ingenio FM
 https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
-#EXTINF:-1 tvg-id="MagicKids.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1304_Magic_Kids.png" group-title="04 - Animación",Magic Kids
-https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
-#EXTINF:-1 tvg-id="AnimeZoneTV.do@SD" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="04 - Animación",Anime Zone TV
-http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="Primired.ar@HD" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="10 - Canales adicionales",Primired (1080p) [Not 24/7]
-https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="kaaps.1458" tvg-logo="https://cdn.m3u.cl/logo/1458_OKfm_105_7.png" group-title="10 - Canales adicionales",OKfm 105.7
 https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="kaaps.movieflix" tvg-logo="https://cdn.m3u.cl/logo/1620_MovieFlix.png" group-title="06 - Cine y series",MovieFlix
