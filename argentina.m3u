@@ -364,8 +364,6 @@ https://stmv1.voxtvhd.com.br/urbanamas/urbanamas/playlist.m3u8
 https://stmvideo6.livecastv.com/vitrola4/vitrola4/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1558" tvg-logo="https://cdn.m3u.cl/logo/1558_Neo_Net_Music.png" group-title="08 - Música",Neo Net Music
 https://panel.host-live.com:19360/8096/8096.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="Telecreativa.ar" tvg-logo="https://cdn.m3u.cl/logo/290_Telecreativa.png" group-title="10 - Canales adicionales",Telecreativa
-https://panel.host-live.com:19360/8012/8012.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Retroclub.ar" tvg-logo="https://cdn.https://m3u.cl/logo/1719_Retroclub.png" group-title="08 - Música",Retroclub
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="ZNNoticias.ar" tvg-logo="https://cdn.m3u.cl/logo/775_ZN_Noticias.png" group-title="02 - Noticias nacionales",ZN Noticias
@@ -380,6 +378,29 @@ https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
 https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="kaaps.movieflix" tvg-logo="https://cdn.m3u.cl/logo/1620_MovieFlix.png" group-title="06 - Cine y series",MovieFlix
 https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Canal4Teleaire.ar" tvg-logo="https://i.imgur.com/XyiNvbY.png" group-title="Municipales AMBA",Canal 4 Teleaire
+https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
+#EXTINF:-1 tvg-id="BayresTV.ar" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="Municipales AMBA",Bayres TV (720p)
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalProvincial.ar" tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="Municipales AMBA",Canal Provincial (360p)
+https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
+#EXTINF:-1 tvg-id="SicardiTV.ar" tvg-logo="https://i.imgur.com/W2EUIL2.png" group-title="Municipales AMBA",Sicardi TV (720p)
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="Municipales AMBA",TV Publica Marcos Paz (720p)
+https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
+#EXTINF:-1 tvg-id="RBDRadioMultimedia.ar" tvg-logo="https://cdn.m3u.cl/logo/797_RBD_Radio_Multimedia.png" group-title="Municipales AMBA",RBD Radio Multimedia
+https://videostream.shockmedia.com.ar:19360/rbdradio/rbdradio.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="UrbanaTeVe.ar" tvg-logo="https://cdn.m3u.cl/logo/1372_Urbana_TeVe.png" group-title="Municipales AMBA",Urbana TeVe
+https://nd106.republicaservers.com:4433/c7812.mp4?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Telecreativa.ar" tvg-logo="https://cdn.m3u.cl/logo/290_Telecreativa.png" group-title="Municipales AMBA",Telecreativa
+https://panel.host-live.com:19360/8012/8012.m3u8
+#EXTINF:-1 group-title="Municipales AMBA",Cabanillas TV Canal 55 — Libertad, Merlo
+https://video.udwn.net:19360/tvnovahd/tvnovahd.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/274_Canal_Cinco_Tigre.png" group-title="Municipales AMBA",Canal 5 Tigre — General Pacheco
+https://videostream.shockmedia.com.ar:19360/cincotv/cincotv.m3u8
+#EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-logo="https://i.imgur.com/fNURpai.png" tvg-name="Canal de la Ciudad" group-title="Municipales AMBA",Canal de la Ciudad — HLS directo
+#EXTVLCOPT:http-user-agent=Android 8.0.0
+https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="Canal2MardelPlata.ar" tvg-logo="https://i.imgur.com/wlKFPBW.jpeg" group-title="11 - Canales provinciales y regionales",Canal 2 Mar del Plata (720p)
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 #EXTINF:-1 tvg-id="Canal2Misiones.ar" tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="11 - Canales provinciales y regionales",Canal 2 Misiones (1080p)
@@ -407,8 +428,6 @@ https://5cd577a3dd8ec.streamlock.net/CAMARAS/live4/playlist.m3u8?PlaylistM3UCL
 https://iptv.ixfo.com.ar:30443/live-HD/C4POS/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal4SanJuan.ar" tvg-logo="https://i.imgur.com/MsCnwRA.png" group-title="11 - Canales provinciales y regionales",Canal 4 San Juan (576p)
 https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal4Teleaire.ar" tvg-logo="https://i.imgur.com/XyiNvbY.png" group-title="11 - Canales provinciales y regionales",Canal 4 Teleaire
-https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4VillaDolores.ar" tvg-logo="https://i.imgur.com/ZKSnGfw.png" group-title="11 - Canales provinciales y regionales",Canal 4 Villa Dolores
 https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
 #EXTINF:-1 tvg-id="5tv.ar" tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="11 - Canales provinciales y regionales",5tv (608p)
@@ -471,16 +490,12 @@ https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-id="AiredeSantaFe.ar" tvg-logo="https://files.catbox.moe/9tm8wx.png" group-title="11 - Canales provinciales y regionales",Aire de Santa Fe (1080p)
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
-#EXTINF:-1 tvg-id="BayresTV.ar" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="11 - Canales provinciales y regionales",Bayres TV (720p)
-https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BVC.ar" tvg-logo="https://i.imgur.com/I06TSx0.png" group-title="11 - Canales provinciales y regionales",BVC
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
 #EXTINF:-1 tvg-id="CableImagenArmstrong.ar" tvg-logo="https://i.imgur.com/U9NuJQC.png" group-title="11 - Canales provinciales y regionales",Cable Imagen Armstrong (540p) [Not 24/7]
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
 #EXTINF:-1 tvg-id="Cadena103TV.ar" tvg-logo="https://i.imgur.com/vBsry35.png" group-title="11 - Canales provinciales y regionales",Cadena103.TV (720p)
 https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalProvincial.ar" tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="11 - Canales provinciales y regionales",Canal Provincial (360p)
-https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="11 - Canales provinciales y regionales",Canal Showsport (720p)
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="11 - Canales provinciales y regionales",Canal TDC
@@ -521,14 +536,10 @@ http://204.199.3.2/.m3u8
 https://media.neuquen.gov.ar/rtn/television/media.m3u8
 #EXTINF:-1 tvg-id="SantaFeCanal.ar" tvg-logo="https://i.imgur.com/C1mY5X4.png" group-title="11 - Canales provinciales y regionales",Santa Fe Canal (1080p)
 https://canalsantaferts.argtelemax.workers.dev
-#EXTINF:-1 tvg-id="SicardiTV.ar" tvg-logo="https://i.imgur.com/W2EUIL2.png" group-title="11 - Canales provinciales y regionales",Sicardi TV (720p)
-https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 #EXTINF:-1 tvg-id="Telesol.ar" tvg-logo="https://i.imgur.com/79sTxtP.png" group-title="11 - Canales provinciales y regionales",Telesol (1080p)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPublicaFueguina.ar" tvg-logo="https://i.imgur.com/4dUvFqa.png" group-title="11 - Canales provinciales y regionales",TV Publica Fueguina (1080p)
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
-#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="11 - Canales provinciales y regionales",TV Publica Marcos Paz (720p)
-https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 #EXTINF:-1 tvg-id="Uniteve.ar" tvg-logo="https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg" group-title="11 - Canales provinciales y regionales",Uniteve (720p) [Not 24/7]
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-id="VillaManteroTV.ar" tvg-logo="https://i.imgur.com/mmEenTm.png" group-title="11 - Canales provinciales y regionales",Villa Mantero TV
@@ -537,23 +548,15 @@ https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 https://srs.unsj.edu.ar/live/xama/xama.flv
 #EXTINF:-1 tvg-id="m3ucl.1394" tvg-logo="https://cdn.m3u.cl/logo/1394_Medios_Provincia.png" group-title="11 - Canales provinciales y regionales",Medios Provincia
 https://stream.arcast.net:4443/mp/mp/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="RBDRadioMultimedia.ar" tvg-logo="https://cdn.m3u.cl/logo/797_RBD_Radio_Multimedia.png" group-title="11 - Canales provinciales y regionales",RBD Radio Multimedia
-https://videostream.shockmedia.com.ar:19360/rbdradio/rbdradio.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="SomosLaPampa.ar" tvg-logo="https://cdn.m3u.cl/logo/1072_Somos_La_Pampa.png" group-title="11 - Canales provinciales y regionales",Somos La Pampa
 https://stream.arcast.com.ar/somosnoticias/somosnoticias/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TeleJunin.ar" tvg-logo="https://cdn.m3u.cl/logo/1368_TeleJunin.png" group-title="11 - Canales provinciales y regionales",TeleJunin
 https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.247" tvg-logo="https://cdn.m3u.cl/logo/247_UNIRIO.png" group-title="11 - Canales provinciales y regionales",UNIRIO
 https://audiov-srv2.rec.unrc.edu.ar/hls/stream.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="UrbanaTeVe.ar" tvg-logo="https://cdn.m3u.cl/logo/1372_Urbana_TeVe.png" group-title="11 - Canales provinciales y regionales",Urbana TeVe
-https://nd106.republicaservers.com:4433/c7812.mp4?PlaylistM3UCL
 #EXTINF:-1 tvg-id="kaaps.279" tvg-logo="https://cdn.m3u.cl/logo/279_Chaco_TV.png" group-title="11 - Canales provinciales y regionales",Chaco TV
 https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal10Salta.ar" tvg-logo="https://cdn.m3u.cl/logo/281_El_10_TV_Salta.png" group-title="11 - Canales provinciales y regionales",El 10 TV Salta
 https://el10tvstream.digitalnoa.com.ar/memfs/accd8bcb-61b0-416b-bf02-0245cb8267f6_output_0.m3u8?session=HQnDkiiefYtyyMntKPEH8d&PlaylistM3UCL
 #EXTINF:-1 tvg-id="kaaps.1460" tvg-logo="https://cdn.m3u.cl/logo/1460_FM_Universo.png" group-title="11 - Canales provinciales y regionales",FM Universo
 https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="PlayboyTVLatinAmerica.us@SD" adult="1" censored="1" parent-code="1111" group-title="18+",Playboy *
-http://187.245.231.226:8000/play/a0mv/index.m3u8
-#EXTINF:-1 tvg-id="Venus.ar@SD" adult="1" censored="1" parent-code="1111" group-title="18+",VENUS *
-http://187.245.231.226:8000/play/a0nn/index.m3u8
