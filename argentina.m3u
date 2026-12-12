@@ -1,3 +1,5 @@
+#EXTINF:-1 tvg-id="A24.ar@SD" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/A24_%282025%29.svg/512px-A24_%282025%29.svg.png" group-title="02 - Noticias nacionales",A24
+https://pbs.github.io/test-streams/pbs/test-pattern/pbs-bars_hevc-avc.m3u8
 #EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/ar/mi.tv.epg.xml"
 #EXTINF:-1 tvg-id="TodoNoticias.ar" tvg-name="TN" tvg-logo="https://raw.githubusercontent.com/reynaldo1311/logos/main/tn.png" group-title="01 - Nacionales",TN
 #EXTVLCOPT:http-referrer=https://tn.com.ar/
