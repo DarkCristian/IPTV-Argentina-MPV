@@ -11,9 +11,7 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/main.m3u8
 #EXTINF:-1 tvg-id="Telesol.ar@SD" tvg-name="Telesol" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="01 - Nacionales",Canal 9 (Repetidora)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPublica.ar@SD" tvg-name="TV Pública" tvg-logo=https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Logo_TV_Publica.svg/240px-Logo_TV_Publica.svg.png" group-title="01 - Nacionales",TV Pública
-#EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
-#EXTVLCOPT:http-origin=https://vmf.edge-apps.net
+#EXTINF:-1 tvg-id="TVPublica.ar@SD" tvg-name="TV Pública" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Logo_TV_Publica.svg/240px-Logo_TV_Publica.svg.png" group-title="01 - Nacionales",TV Pública
 https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_480p.m3u8
 #EXTINF:-1 tvg-id="TierraMiaTV.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/294_Tierramia_TV.png" group-title="08 - Música",Tierramia TV
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8
@@ -98,9 +96,9 @@ http://187.245.231.226:8000/play/a0lg/index.m3u8
 http://181.78.79.131:8000/play/a0qm
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="04 - Infantiles",Discovery Kids
 http://181.224.200.5:2277/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.us@South" group-title="04 - Infantiles",Disney Channel *
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/512px-2019_Disney_Channel_logo.svg.png" group-title="04 - Infantiles",Disney Channel *
 http://187.245.231.226:8000/play/a0u2/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJuniorLatinAmerica.us@South" group-title="04 - Infantiles",Disney Jr. *
+#EXTINF:-1 tvg-id="DisneyJuniorLatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Disney_Junior.svg/512px-Disney_Junior.svg.png" group-title="04 - Infantiles",Disney Jr. *
 http://187.245.231.226:8000/play/a0lh/index.m3u8
 #EXTINF:-1 tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="04 - Infantiles",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
@@ -164,13 +162,13 @@ http://138.121.15.230:9002/A&E/index.m3u8
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="06 - Cine y series",Lifetime Latin America (1080p)
 http://138.121.15.230:9002/LIFETIME/index.m3u8
-#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" group-title="06 - Cine y series",FX *
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="06 - Cine y series",FX *
 http://187.245.231.226:8000/play/a0n4/index.m3u8
 #EXTINF:-1 tvg-id="FilmAndArtsLatinAmerica.us@SD" group-title="06 - Cine y series",Film & Arts *
 http://187.245.231.226:8000/play/a0l6/index.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@South" group-title="06 - Cine y series",E! Entertainment *
 http://187.245.231.226:8000/play/a0nz/index.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us@South" group-title="06 - Cine y series",TNT *
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="06 - Cine y series",TNT *
 http://187.245.231.226:8000/play/a0lv/index.m3u8
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us@South" group-title="06 - Cine y series",TNT Series *
 http://187.245.231.226:8000/play/a0ln/index.m3u8
