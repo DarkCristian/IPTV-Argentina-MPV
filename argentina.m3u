@@ -41,8 +41,12 @@ https://pbs.github.io/test-streams/pbs/test-pattern/pbs-bars-AVC-720p.m3u8
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-id="ar#espn" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="03 - Deportes",ESPN
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="03 - Deportes",ESPN (Alt)
+http://187.245.231.226:8000/play/a0tj/index.m3u8
 #EXTINF:-1 tvg-id="ar#espn-2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="03 - Deportes",ESPN 2
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="03 - Deportes",ESPN 2 (Alt)
+http://187.245.231.226:8000/play/a0tk/index.m3u8
 #EXTINF:-1 tvg-id="ar#espn-3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/ESPN3_Logo.png" group-title="03 - Deportes",ESPN 3 *
 http://187.245.231.226:8000/play/a0tf/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="03 - Deportes",ESPN 4
