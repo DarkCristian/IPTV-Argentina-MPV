@@ -10,4 +10,4 @@ mpv --playlist="https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MP
 
 Los enlaces apuntan a señales de terceros. La disponibilidad depende de cada proveedor.
 
-El Nueve usa su directo oficial de YouTube. La prueba desde la grilla de Dekho devolvió «Canal no disponible».
+
