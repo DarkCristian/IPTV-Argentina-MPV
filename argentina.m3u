@@ -543,7 +543,7 @@ https://srs.unsj.edu.ar/live/xama/xama.flv
 #EXTINF:-1 tvg-id="m3ucl.1394" tvg-logo="https://cdn.m3u.cl/logo/1394_Medios_Provincia.png" group-title="11 - Canales provinciales y regionales",Medios Provincia
 https://stream.arcast.net:4443/mp/mp/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="SomosLaPampa.ar" tvg-logo="https://cdn.m3u.cl/logo/1072_Somos_La_Pampa.png" group-title="11 - Canales provinciales y regionales",Somos La Pampa
-https://stream.arcast.com.ar/somosnoticias/somosnoticias/playlist.m3u8?PlaylistM3UCL
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="TeleJunin.ar" tvg-logo="https://cdn.m3u.cl/logo/1368_TeleJunin.png" group-title="11 - Canales provinciales y regionales",TeleJunin
 https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.247" tvg-logo="https://cdn.m3u.cl/logo/247_UNIRIO.png" group-title="11 - Canales provinciales y regionales",UNIRIO
