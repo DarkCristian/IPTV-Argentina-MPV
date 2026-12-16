@@ -35,14 +35,8 @@ http://neospaxy.top:8080/8141768508294/fa788c17cffa/10077
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="01 - Nacionales",NET TV (1080p)
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 group-title="02 - Noticias nacionales",Argentina/12
-https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
-#EXTINF:-1 group-title="08 - Música",Rock & Pop TV (ex Bravo TV)
-https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="CronicaTV.ar" tvg-logo="https://i.imgur.com/k2Ku8Ib.png" group-title="02 - Noticias nacionales",Crónica TV
 http://31.43.191.125:8080/SVIP0137173265033423/21748980902062/4746
-#EXTINF:-1 group-title="02 - Noticias nacionales",El Destape Sin Fin
-https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-logo="https://i.imgur.com/fNURpai.png" tvg-name="Canal de la Ciudad" group-title="01 - Nacionales",Canal de la Ciudad — HLS directo
 #EXTVLCOPT:http-user-agent=Android 8.0.0
 https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
@@ -52,8 +46,6 @@ http://neospaxy.top:8080/8141768508294/fa788c17cffa/10008
 http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/9994
 #EXTINF:-1 tvg-id="PlusPerfil.ar" tvg-name="+Perfil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/%2BPerfil_Logo_2026.png" group-title="02 - Noticias nacionales",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="02 - Noticias nacionales",DNEWS
-https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="CarasTV.ar" tvg-logo="https://i.imgur.com/7dl4yQY.jpeg" group-title="02 - Noticias nacionales",Caras TV (1080p)
 https://unlimited1-cl-isp.dps.live/carastv/carastv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Mt0UCXk.png" tvg-id="SenateTV.ar" group-title="01 - Nacionales",Senado TV
