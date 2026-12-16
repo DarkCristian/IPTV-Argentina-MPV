@@ -130,7 +130,7 @@ http://168.228.44.241:9997/play/a073/index.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk@LatinAmerica" group-title="05 - Internacionales",BBC News *
 http://187.245.231.226:8000/play/a0rw/index.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es@HD" tvg-name="TVE Internacional América" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="05 - Internacionales",TVE Internacional América
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional América" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="05 - Internacionales",TVE Internacional América
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="06 - Cine y series",USA Network Latin America (1080p)
 http://138.121.15.230:9002/USA/index.m3u8
@@ -244,6 +244,8 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
 #EXTINF:-1 tvg-id="TeletrakTV.cl" tvg-name="Teletrak TV" tvg-logo="https://i.imgur.com/NoJvlig.png" group-title="03 - Deportes",Teletrak TV
 https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PXSports.mx" tvg-name="PX Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png" group-title="03 - Deportes",PX Sports
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/10098
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-logo="https://i.imgur.com/cZWoJWD.png" http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",Cinemax HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
@@ -377,7 +379,7 @@ https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca
 https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="IngenioFM.ar" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="08 - Música",Ingenio FM
 https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
-#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="08 - Música",MTV Latin America
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="08 - Música",MTV Latin America
 http://15.204.246.24:8080/MTVHD/index.m3u8
 #EXTINF:-1 tvg-id="kaaps.1458" tvg-logo="https://cdn.m3u.cl/logo/1458_OKfm_105_7.png" group-title="10 - Canales adicionales",OKfm 105.7
 https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
@@ -385,9 +387,9 @@ https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 tvg-id="kaaps.movieflix" tvg-logo="https://cdn.m3u.cl/logo/1620_MovieFlix.png" group-title="06 - Cine y series",MovieFlix
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
-#EXTINF:-1 tvg-id="Volver.ar@SD" tvg-name="Volver" tvg-logo="https://i.imgur.com/PYvSZMb.png" group-title="06 - Cine y series",Volver
+#EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" tvg-logo="https://i.imgur.com/PYvSZMb.png" group-title="06 - Cine y series",Volver
 http://200.50.155.180:8010/play/a0h0l/index.m3u8
-#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="06 - Cine y series",Telemundo Internacional
+#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="06 - Cine y series",Telemundo Internacional
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="HBOMundiLatinAmerica.us" tvg-name="HBO Mundi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" group-title="06 - Cine y series",HBO Mundi
 http://neospaxy.top:8080/8141768508294/fa788c17cffa/10033
@@ -572,3 +574,5 @@ https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8?PlaylistM3UCL
 https://el10tvstream.digitalnoa.com.ar/memfs/accd8bcb-61b0-416b-bf02-0245cb8267f6_output_0.m3u8?session=HQnDkiiefYtyyMntKPEH8d&PlaylistM3UCL
 #EXTINF:-1 tvg-id="kaaps.1460" tvg-logo="https://cdn.m3u.cl/logo/1460_FM_Universo.png" group-title="11 - Canales provinciales y regionales",FM Universo
 https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="TRU TV Córdoba" tvg-logo="https://trutv.com.ar/wp-content/uploads/2023/08/cropped-logo-tru-alpha-192x192.png" group-title="11 - Canales provinciales y regionales",TRU TV Córdoba
+http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/359946
