@@ -277,7 +277,7 @@ http://45.5.117.57:8999/play/a0gi/index.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="06 - Cine y series",E! Entertainment *
 http://187.245.231.226:8000/play/a0nz/index.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="08 - Música",MTV Latin America
-http://15.204.246.24:8080/MTVHD/index.m3u8
+http://38.250.174.39:8199/play/a01m/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RO9Dz3X.png" tvg-id="QuieroMusicaenmiIdioma.ar" group-title="08 - Música",Quiero Música en mi Idioma
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gwpETyS.png" tvg-id="CMElCanaldelaMusica.ar" group-title="08 - Música",CM Canal de la Música
