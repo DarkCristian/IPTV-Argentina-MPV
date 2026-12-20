@@ -93,19 +93,47 @@ https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
 #EXTINF:-1 tvg-id="TeletrakTV.cl" tvg-name="Teletrak TV" tvg-logo="https://i.imgur.com/NoJvlig.png" group-title="03 - Deportes",Teletrak TV
 https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="07 - Documentales y estilo de vida",Discovery Turbo
-http://38.134.250.110:8000/play/a01y/index.m3u8
+http://181.78.61.202:8000/play/a02f
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar" tvg-logo="https://cdn.m3u.cl/logo/282_Garage_TV.png" group-title="10 - Canales adicionales",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="MagicKids.ar" tvg-logo="https://cdn.m3u.cl/logo/1304_Magic_Kids.png" group-title="04 - Animación",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTINF:-1 tvg-id="RetroMagico.ar" tvg-name="Retro Mágico" tvg-logo="https://gia.tv/streams/logo/209185.jpg?1750372435" group-title="09 - Animación",Retro Mágico
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
-#EXTINF:-1 tvg-name="LOCOMOTION 24/7" tvg-id="LOCOMOTION24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="09 - Animación",Locomotion TV
-https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
-#EXTINF:-1 tvg-id="AnimeZoneTV.do" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="04 - Animación",Anime Zone TV
-http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Primired.ar@HD" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="10 - Canales adicionales",Primired (1080p) [Not 24/7]
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="09 - Animación",Locomotion - Primera señal [No 24/7]
+http://146.19.49.197:81/live/animextv_hi/index.m3u8
+#EXTINF:-1 tvg-name="LOCOMOTION 24/7" tvg-id="LOCOMOTION24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="09 - Animación",Locomotion - Segunda señal
+https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+#EXTINF:-1 tvg-id="AnimeZoneTV.do" tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="09 - Animación",Anime Zone TV
+http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="09 - Animación",EnerGeek Retro
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-fan-2.png" group-title="09 - Animación",EnerGeek Fan
+https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="09 - Animación",TALTAL TV 2
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="09 - Animación",Animash
+http://181.78.121.15:8000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="09 - Animación",Anime TV (América Latina)
+https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://janimotion.com/brand/janimotion-mark.svg" group-title="09 - Animación",Janimotion
+https://janimotion.com/hls/janimotion/index.m3u8
+#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.iPAbU62fa2F3Pyeg0bHG-wHaEK?r=0&pid=Api" group-title="09 - Animación",Anime XTV [No 24/7]
+http://animezonetv.net:81/live_hls/animetest/index.m3u8
+#EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/anime-presente-150x150.jpg" group-title="09 - Animación",Anime Presente
+https://183.giatvcdn.com/giatvplayout7/giatv-209624/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="09 - Animación",ETC TV (Chile)
+http://45.4.3.177:9999/play/a0ge
+#EXTINF:-1 tvg-logo="https://cdn.textstudio.com/output/preset/preview/medium/0/6/0/4/406_4265b.png" group-title="09 - Animación",Dragon Ball / Dragon Ball Z
+https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8Djdmdqn/Dragon-Ball-Super-TV.png" group-title="09 - Animación",Dragon Ball Super
+https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.textstudio.com/output/preset/preview/medium/0/6/0/4/406_4265b.png" group-title="09 - Animación",Dragon Ball Películas
+https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/212089.jpg?1789175719" group-title="09 - Animación",Death Note - Elfen Lied
+https://183.giatvcdn.com/giatvplayout7/giatv-212089/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png" tvg-id="Pakapaka.ar" group-title="04 - Infantiles",Pakapaka
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="04 - Infantiles",Cartoon Network Latin America South Atlantic (1080p)
@@ -164,8 +192,8 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 http://187.245.231.226:8000/play/a0rw/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/x8rjGhp.png" tvg-id="TV5MondeLatinAmerica.fr" group-title="05 - Internacionales",TV5MONDE Amérique Latine
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
-#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="06 - Cine y series",USA Network Latin America (1080p)
-https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
+#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="06 - Cine y series",USA Network Latin America (480p)
+http://181.224.255.210:8001/play/a0qt/index.m3u8?hls
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="06 - Cine y series",Star Channel Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="06 - Cine y series",Universal TV
@@ -185,7 +213,7 @@ https://cdnbarinas.tvzamora.com/warner/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="06 - Cine y series",Sony Channel (Argentina) (1080p)
 http://45.5.117.57:8999/play/a02t/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="06 - Cine y series",Cinemax
-https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+http://190.108.83.69:8000/play/a06s/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="06 - Cine y series",Studio Universal Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 #EXTINF:-1 group-title="06 - Cine y series",Paramount Network
@@ -241,7 +269,7 @@ http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="07 - Documentales y estilo de vida",Discovery Home & Health Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="07 - Documentales y estilo de vida",Discovery Home & Health Panregional
-https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
+http://205.235.6.29:8000/play/a0y6/index.m3u8?hls
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="07 - Documentales y estilo de vida",Animal Planet
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 #EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="07 - Documentales y estilo de vida",Ciudad Magazine
@@ -524,7 +552,7 @@ https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8?PlaylistM3UC
 #EXTINF:-1 tvg-id="Canal12VenadoTuerto.ar" tvg-logo="https://i.imgur.com/b93YC0V.jpeg" group-title="11 - Canales provinciales y regionales",Canal 12 Venado Tuerto (1080i)
 https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
 #EXTINF:-1 tvg-id="Canal13Jujuy.ar" tvg-logo="https://i.imgur.com/lmKLiJ3.jpg" group-title="11 - Canales provinciales y regionales",Canal 13 Jujuy (720p)
-https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
+https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
 #EXTINF:-1 tvg-id="Canal13LaRioja.ar" tvg-logo="https://i.imgur.com/OI97Sgq.png" group-title="11 - Canales provinciales y regionales",Canal 13 La Rioja (480p)
 http://arcast.net:1935/mp/mp/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal20VillaMaria.ar" tvg-logo="https://i.imgur.com/PaQH5JM.png" http-referrer="https://www.canal20villamaria.com.ar/" group-title="11 - Canales provinciales y regionales",Canal 20 Villa Maria (1080p)
