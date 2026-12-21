@@ -94,7 +94,7 @@ https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
 #EXTINF:-1 tvg-id="Primired.ar@HD" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="10 - Canales adicionales",Primired (1080p) [Not 24/7]
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="09 - Animación",Locomotion - Primera señal [No 24/7]
+#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="https://i.ibb.co/fVdNPG7q/Logo-Anime-XTV.png" group-title="09 - Animación",ANIME XTV - Primera señal [No 24/7]
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 #EXTINF:-1 tvg-name="LOCOMOTION 24/7" tvg-id="LOCOMOTION24/7" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="09 - Animación",Locomotion - Segunda señal
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
