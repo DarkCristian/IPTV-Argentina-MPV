@@ -135,7 +135,7 @@ https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="NickJrLatinAmerica.us" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="04 - Infantiles",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-id="BabyTV.uk" group-title="04 - Infantiles",BabyTV
-http://138.121.15.230:9002/BABY-TV/index.m3u8
+http://starlatino.tv:8880/DigitalService117f/34JXLSjPwQA4/321969
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="04 - Infantiles",Tooncast (SD)
 http://45.167.1.137:8000/play/a03a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="04 - Animación",BitMe
