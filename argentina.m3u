@@ -34,7 +34,7 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="01 - Nacionales",NET TV (1080p)
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="CronicaTV.ar" tvg-logo="https://i.imgur.com/k2Ku8Ib.png" group-title="02 - Noticias nacionales",Crónica TV
 http://31.43.191.125:8080/SVIP0137173265033423/21748980902062/4746
 #EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-logo="https://i.imgur.com/fNURpai.png" tvg-name="Canal de la Ciudad" group-title="01 - Nacionales",Canal de la Ciudad — HLS directo
