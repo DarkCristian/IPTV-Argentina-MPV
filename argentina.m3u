@@ -2,7 +2,7 @@
 #EXTINF:-1 group-title="00 - Multicanarg",Multicanarg
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/841295bb8468db24a82da358ed5e60b535f7198f/donaciones-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="LaNacionPlus.ar" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqtZB_6WG36RuIrX7Npa_XgoeV-KK74HcQ7m9xWQcKI7E=s900-c-k-c0x00ffffff-no-rj" group-title="02 - Noticias nacionales",LN+
-http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/490466
+http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/10031
 #EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/A24_%282025%29.svg/512px-A24_%282025%29.svg.png" group-title="02 - Noticias nacionales",A24
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="TN.ar" tvg-name="TN" tvg-logo="https://raw.githubusercontent.com/reynaldo1311/logos/main/tn.png" group-title="01 - Nacionales",TN
@@ -10,7 +10,7 @@ https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.
 #EXTVLCOPT:http-origin=https://tn.com.ar
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 #EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://www.c5n.com/css-custom/326/images/logo-c5n.svg" group-title="02 - Noticias nacionales",C5N
-http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4728.m3u8
+http://200.50.155.180:8010/play/a0h22/index.m3u8
 #EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="01 - Nacionales",Telemax (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-id="LatinaTV.ar" tvg-logo="https://telecentro.com.ar/img/cm/channels/Latinatv%20128.png" group-title="08 - Música",Latina TV
@@ -25,6 +25,10 @@ https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="01 - Nacionales",Telefe (1080p)
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="01 - Nacionales",Telefe ALT
+http://181.224.255.210:8001/play/a0q5
+#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Undefined",Telefe Internacional (1080p)
+http://200.115.120.1:8000/play/ca016/index.m3u8
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="02 - Noticias nacionales",Canal 26 (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://i.imgur.com/TrgBAdA.png" http-referrer="https://vodgc.net" group-title="01 - Nacionales",El Trece (1080p)
@@ -48,6 +52,8 @@ http://200.50.155.180:8010/play/a0h12/index.m3u8
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="CarasTV.ar" tvg-logo="https://i.imgur.com/7dl4yQY.jpeg" group-title="02 - Noticias nacionales",Caras TV (1080p)
 https://unlimited1-cl-isp.dps.live/carastv/carastv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Mt0UCXk.png" tvg-id="" group-title="01 - Nacionales",Senado TV
+https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="03 - Deportes",TNT Sports Premium ArgentinaHD (1080p)
 http://neospaxy.top:8080/8141768508294/fa788c17cffa/9980
 #EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="03 - Deportes",ESPN Premium
@@ -131,7 +137,7 @@ http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="04 - Infantiles",Discovery Kids
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/512px-2019_Disney_Channel_logo.svg.png" group-title="04 - Infantiles",Disney Channel
-http://187.245.231.226:8000/play/a0u2/index.m3u8
+http://45.185.163.75:8000/play/a02j/index.m3u8
 #EXTINF:-1 tvg-id="ar#disney-jr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Disney_Junior.svg/512px-Disney_Junior.svg.png" group-title="04 - Infantiles",Disney Jr.
 http://187.245.231.226:8000/play/a0lh/index.m3u8
 #EXTINF:-1 tvg-id="ClanInternacional.es" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="04 - Infantiles",Clan
@@ -143,7 +149,7 @@ http://138.121.15.230:9002/BABY-TV/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="04 - Infantiles",Tooncast (SD)
 http://45.167.1.137:8000/play/a03a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="04 - Animación",BitMe
-http://31.43.191.125:8080/SVIP0137173265033423/21748980902062/5213
+http://neospaxy.top:8080/4621755448830872/a87441d3e2fe/52582
 #EXTINF:-1 tvg-id="PlimPlim.ar" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="10 - Canales adicionales",Plim Plim (1080p)
 http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" tvg-id="AdultSwimLatinAmerica.us" group-title="09 - Animación",Adult Swim
@@ -254,6 +260,8 @@ http://205.235.6.29:8000/play/a0y6/index.m3u8?hls
 http://181.79.151.187:9000/play/a01d
 #EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="07 - Documentales y estilo de vida",Ciudad Magazine
 https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cJC22gJ.png" tvg-id="MasChic.ar" group-title="07 - Documentales y estilo de vida",Más Chic
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534795
 #EXTINF:-1 group-title="07 - Documentales y estilo de vida",Glitz
 http://starlatino.tv:8880/DigitalService117f/34JXLSjPwQA4/135432
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" group-title="07 - Documentales y estilo de vida",El Gourmet South (1080p)
@@ -443,6 +451,8 @@ https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 #EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="Municipales AMBA",TV Publica Marcos Paz (720p)
 https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
+#EXTINF:-1 tvg-id="RBDRadioMultimedia.ar" tvg-logo="https://cdn.m3u.cl/logo/797_RBD_Radio_Multimedia.png" group-title="Radios y Musica",RBD Radio Multimedia
+https://videostream.shockmedia.com.ar:19360/rbdradio/rbdradio.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="UrbanaTeVe.ar" tvg-logo="https://cdn.m3u.cl/logo/1372_Urbana_TeVe.png" group-title="Municipales AMBA",Urbana TeVe
 https://nd106.republicaservers.com:4433/c7812.mp4?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Telecreativa.ar" tvg-logo="https://cdn.m3u.cl/logo/290_Telecreativa.png" group-title="Municipales AMBA",Telecreativa
@@ -557,7 +567,7 @@ https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
 #EXTINF:-1 tvg-id="CorreaRadiovision.ar" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" group-title="11 - Canales provinciales y regionales",Correa Radiovision (720p)
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar" tvg-logo="https://cdn.m3u.cl/logo/1143_Cosmos_TV.png" group-title="11 - Canales provinciales y regionales",Cosmos Tv
-https://canaletaplus.com:3922/live/cosmoslive.m3u8
+https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 #EXTINF:-1 tvg-id="EcoTV.ar" tvg-logo="https://i.imgur.com/V2ldYVd.jpg" group-title="11 - Canales provinciales y regionales",Eco TV (1080p)
 https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
 #EXTINF:-1 tvg-id="LitusTV.ar" tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="11 - Canales provinciales y regionales",Litus TV (720p) [Not 24/7]
