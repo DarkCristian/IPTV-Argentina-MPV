@@ -540,6 +540,14 @@ https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="CanalTDC.ar" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="11 - Canales provinciales y regionales",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
+#EXTINF:-1 tvg-id="RadioUBA.ar" tvg-logo="https://netplayer.net/files/radioStations/radio-uba_200x200_ioLVfSI3WLU.png" group-title="Radios y Musica",Radio UBA FM 87.9
+https://radiostreaming.rec.uba.ar:8000/LiveRadioUBA
+#EXTINF:-1 tvg-id="RadioUNLPAM1390.ar" tvg-logo="https://www.radiouniversidad.unlp.edu.ar/wp-content/uploads/2020/02/logo.png" group-title="Radios y Musica",Radio Universidad UNLP AM 1390
+https://stream.radiouniversidad.unlp.edu.ar:8050/am
+#EXTINF:-1 tvg-id="RadioUNLPFM1075.ar" tvg-logo="https://www.radiouniversidad.unlp.edu.ar/wp-content/uploads/2020/02/logo.png" group-title="Radios y Musica",Radio Universidad UNLP FM 107.5
+https://stream.radiouniversidad.unlp.edu.ar:8040/fm
+#EXTINF:-1 tvg-id="LT10RadioUniversidad.ar" tvg-logo="https://myradioenvivo.ar/public/uploads/radio_img/lt10/play_250_250.webp" group-title="Radios y Musica",LT10 Radio Universidad UNL
+https://radio.arcast.net:1060/stream
 #EXTINF:-1 tvg-id="CanalUniversidad.ar" tvg-logo="https://i.imgur.com/trmPKYw.png" group-title="11 - Canales provinciales y regionales",Canal Universidad
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
 #EXTINF:-1 tvg-id="CatamarcaTV.ar" tvg-logo="https://i.imgur.com/CEuPoqG.png" group-title="11 - Canales provinciales y regionales",Catamarca TV (720p)
