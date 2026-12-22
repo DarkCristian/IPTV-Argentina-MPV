@@ -548,6 +548,12 @@ https://stream.radiouniversidad.unlp.edu.ar:8050/am
 https://stream.radiouniversidad.unlp.edu.ar:8040/fm
 #EXTINF:-1 tvg-id="LT10RadioUniversidad.ar" tvg-logo="https://myradioenvivo.ar/public/uploads/radio_img/lt10/play_250_250.webp" group-title="Radios y Musica",LT10 Radio Universidad UNL
 https://radio.arcast.net:1060/stream
+#EXTINF:-1 tvg-id="RadioUNLaM.ar" tvg-logo="https://www.fm891.com.ar/wp-content/uploads/2018/04/cropped-logo_cuadrado-192x192.png" group-title="Radios y Musica",Radio Universidad UNLaM FM 89.1
+https://media.cdnvid.com/public/nzcpzkz8mhjf.m3u8
+#EXTINF:-1 tvg-id="RadioConurbanaUNLZ.ar" tvg-logo="https://www.radioconurbana.unlz.edu.ar/wordpress/wp-content/uploads/2021/11/logo-.png" group-title="Radios y Musica",Radio Conurbana UNLZ
+https://argentina.republicahosting.com:1281/live
+#EXTINF:-1 tvg-id="LaUniRadioUNGS.ar" tvg-logo="https://www.ungs.edu.ar/wp-content/uploads/2024/06/ISOLOGO-300X300-WEB.png" group-title="Radios y Musica",La Uni Radio UNGS FM 91.7
+https://live-ar1.cdnrad.com/hls/launiradio/master.m3u8
 #EXTINF:-1 tvg-id="CanalUniversidad.ar" tvg-logo="https://i.imgur.com/trmPKYw.png" group-title="11 - Canales provinciales y regionales",Canal Universidad
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
 #EXTINF:-1 tvg-id="CatamarcaTV.ar" tvg-logo="https://i.imgur.com/CEuPoqG.png" group-title="11 - Canales provinciales y regionales",Catamarca TV (720p)
