@@ -421,9 +421,9 @@ https://stmv3.voxtvhd.com.br/znnoticias/znnoticias/playlist.m3u8?PlaylistM3UCL
 https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1462" tvg-logo="https://cdn.m3u.cl/logo/1462_Inminente_TV.png" group-title="Radios y Musica",Inminente TV
 https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="IngenioFM.ar" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="08 - Música",Ingenio FM
-https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
-#EXTINF:-1 tvg-id="kaaps.1458" tvg-logo="https://cdn.m3u.cl/logo/1458_OKfm_105_7.png" group-title="10 - Canales adicionales",OKfm 105.7
+#EXTINF:-1 tvg-id="IngenioFM.ar" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="Radios y Musica",Ingenio FM
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
+#EXTINF:-1 tvg-id="kaaps.1458" tvg-logo="https://cdn.m3u.cl/logo/1458_OKfm_105_7.png" group-title="Radios y Musica",OKfm 105.7
 https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal4Teleaire.ar" tvg-logo="https://i.imgur.com/XyiNvbY.png" group-title="Municipales AMBA",Canal 4 Teleaire
 https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
@@ -433,7 +433,7 @@ https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
 #EXTINF:-1 tvg-id="SicardiTV.ar" tvg-logo="https://i.imgur.com/W2EUIL2.png" group-title="Municipales AMBA",Sicardi TV (720p)
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="Municipales AMBA",TV Publica Marcos Paz (720p)
+#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="Radios y Musica",TV Publica Marcos Paz (720p)
 https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 #EXTINF:-1 tvg-id="RBDRadioMultimedia.ar" tvg-logo="https://cdn.m3u.cl/logo/797_RBD_Radio_Multimedia.png" group-title="Radios y Musica",RBD Radio Multimedia
 https://videostream.shockmedia.com.ar:19360/rbdradio/rbdradio.m3u8?PlaylistM3UCL
