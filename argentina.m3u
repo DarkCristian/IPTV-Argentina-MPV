@@ -548,7 +548,7 @@ https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 tvg-id="CiudadTVResistencia.ar" tvg-logo="https://i.imgur.com/oL8SMTL.png" group-title="11 - Canales provinciales y regionales",Ciudad TV Resistencia (720p)
 https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
-#EXTINF:-1 tvg-id="CorreaRadiovision.ar" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" group-title="11 - Canales provinciales y regionales",Correa Radiovision (720p)
+#EXTINF:-1 tvg-id="CorreaRadiovision.ar" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" group-title="Radios y Musica",Correa Radiovision (720p)
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar" tvg-logo="https://cdn.m3u.cl/logo/1143_Cosmos_TV.png" group-title="11 - Canales provinciales y regionales",Cosmos Tv
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
