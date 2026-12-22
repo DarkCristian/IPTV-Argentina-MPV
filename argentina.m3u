@@ -578,7 +578,7 @@ https://nd106.republicaservers.com/hls/c8094/index.m3u8
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-id="VillaManteroTV.ar" tvg-logo="https://i.imgur.com/mmEenTm.png" group-title="11 - Canales provinciales y regionales",Villa Mantero TV
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
-#EXTINF:-1 tvg-id="XamaTV.ar" tvg-logo="https://i.imgur.com/dcNzVNN.png" group-title="11 - Canales provinciales y regionales",Xama TV
+#EXTINF:-1 tvg-id="XamaTV.ar" tvg-logo="https://i.imgur.com/dcNzVNN.png" group-title="Radios y Musica",Xama TV
 https://srs.unsj.edu.ar/live/xama/xama.flv
 #EXTINF:-1 tvg-id="m3ucl.1394" tvg-logo="https://cdn.m3u.cl/logo/1394_Medios_Provincia.png" group-title="11 - Canales provinciales y regionales",Medios Provincia
 https://stream.arcast.net:4443/mp/mp/playlist.m3u8?PlaylistM3UCL
