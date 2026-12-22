@@ -436,12 +436,12 @@ https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 #EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="Radios y Musica",TV Publica Marcos Paz (720p)
 https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 #EXTINF:-1 tvg-id="RBDRadioMultimedia.ar" tvg-logo="https://cdn.m3u.cl/logo/797_RBD_Radio_Multimedia.png" group-title="Radios y Musica",RBD Radio Multimedia
-https://videostream.shockmedia.com.ar:19360/rbdradio/rbdradio.m3u8?PlaylistM3UCL
+https://streaming.radiosenlinea.com.ar:10637/live
 #EXTINF:-1 tvg-id="UrbanaTeVe.ar" tvg-logo="https://cdn.m3u.cl/logo/1372_Urbana_TeVe.png" group-title="Municipales AMBA",Urbana TeVe
 https://nd106.republicaservers.com:4433/c7812.mp4?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Telecreativa.ar" tvg-logo="https://cdn.m3u.cl/logo/290_Telecreativa.png" group-title="Municipales AMBA",Telecreativa
 https://panel.host-live.com:19360/8012/8012.m3u8
-#EXTINF:-1 group-title="Municipales AMBA",Cabanillas TV Canal 55 — Libertad, Merlo
+#EXTINF:-1 group-title="Radios y Musica",La Bacana TV
 https://video.udwn.net:19360/tvnovahd/tvnovahd.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/274_Canal_Cinco_Tigre.png" group-title="Municipales AMBA",Canal 5 Tigre — General Pacheco
 https://videostream.shockmedia.com.ar:19360/cincotv/cincotv.m3u8
