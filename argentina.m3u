@@ -85,7 +85,7 @@ http://neospaxy.top:8080/8141768508294/fa788c17cffa/10098
 #EXTINF:-1 tvg-id="TeletrakTV.cl" tvg-name="Teletrak TV" tvg-logo="https://i.imgur.com/NoJvlig.png" group-title="03 - Deportes",Teletrak TV
 https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="07 - Documentales y estilo de vida",Discovery Turbo
-http://181.78.61.202:8000/play/a02f
+http://45.5.117.57:8999/play/a03w/index.m3u8
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar" tvg-logo="https://cdn.m3u.cl/logo/282_Garage_TV.png" group-title="10 - Canales adicionales",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="MagicKids.ar" tvg-logo="https://cdn.m3u.cl/logo/1304_Magic_Kids.png" group-title="04 - Animación",Magic Kids
