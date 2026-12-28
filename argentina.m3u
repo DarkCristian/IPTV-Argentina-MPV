@@ -422,7 +422,7 @@ https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="m3ucl.1462" tvg-logo="https://cdn.m3u.cl/logo/1462_Inminente_TV.png" group-title="Radios y Musica",Inminente TV
 https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="IngenioFM.ar" tvg-logo="https://cdn.m3u.cl/logo/1360_Ingenio_FM.png" group-title="Radios y Musica",Ingenio FM
-https://videostream.shockmedia.com.ar/hls/ingeniofm/ingeniofm.m3u8
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="kaaps.1458" tvg-logo="https://cdn.m3u.cl/logo/1458_OKfm_105_7.png" group-title="Radios y Musica",OKfm 105.7
 https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Canal4Teleaire.ar" tvg-logo="https://i.imgur.com/XyiNvbY.png" group-title="Municipales AMBA",Canal 4 Teleaire
@@ -579,7 +579,7 @@ https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.
 #EXTINF:-1 tvg-id="NGFederal.ar" tvg-logo="https://i.imgur.com/lJCIqYn.png" group-title="11 - Canales provinciales y regionales",NG Federal (720p)
 http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTVNeuquen.ar" tvg-logo="https://i.imgur.com/HXBLozl.png" group-title="Radios y Musica",Radio TV Neuquen (720p) [Not 24/7]
-https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="SantaFeCanal.ar" tvg-logo="https://i.imgur.com/C1mY5X4.png" group-title="11 - Canales provinciales y regionales",Santa Fe Canal (1080p)
 https://canalsantaferts.argtelemax.workers.dev
 #EXTINF:-1 tvg-id="Telesol.ar" tvg-logo="https://i.imgur.com/79sTxtP.png" group-title="11 - Canales provinciales y regionales",Telesol (1080p)
@@ -591,7 +591,7 @@ https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-id="VillaManteroTV.ar" tvg-logo="https://i.imgur.com/mmEenTm.png" group-title="11 - Canales provinciales y regionales",Villa Mantero TV
 https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="XamaTV.ar" tvg-logo="https://i.imgur.com/dcNzVNN.png" group-title="Radios y Musica",Xama TV
-https://srs.unsj.edu.ar/live/xama/xama.flv
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
 #EXTINF:-1 tvg-id="m3ucl.1394" tvg-logo="https://cdn.m3u.cl/logo/1394_Medios_Provincia.png" group-title="11 - Canales provinciales y regionales",Medios Provincia
 https://stream.arcast.net:4443/mp/mp/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="TeleJunin.ar" tvg-logo="https://cdn.m3u.cl/logo/1368_TeleJunin.png" group-title="11 - Canales provinciales y regionales",TeleJunin
