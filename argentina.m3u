@@ -116,7 +116,7 @@ https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.textstudio.com/output/preset/preview/medium/0/6/0/4/406_4265b.png" group-title="09 - Animación",Dragon Ball Películas
 https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/212089.jpg?1789175719" group-title="09 - Animación",Death Note - Elfen Lied
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/212089.jpg?1789175719" group-title="09 - Animación",Death Note
 https://183.giatvcdn.com/giatvplayout7/giatv-212089/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="04 - Infantiles",Cartoon Network Latin America South Atlantic (SD)
 http://158.172.217.18:8000/play/a03a/index.m3u8
